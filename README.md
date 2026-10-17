@@ -11,10 +11,10 @@
 
 ---
 
-## 🚀 Overview
+##  Overview
 **CyberPulse** is a lightweight, zero-latency command-line hardware monitor built in Python. It taps directly into system sensors using `psutil` and renders a live, color-coded telemetry interface in the terminal using `rich`.
 
-### ✨ Key Features
+### Key Features
 * **Per-Core CPU Telemetry:** Live load percentages and clock frequencies with dynamic color thresholds.
 * **Memory & Storage Analytics:** Real-time RAM, Swap, and root disk utilization bars.
 * **Network I/O Tracking:** Monitors cumulative uplink and downlink bandwidth.
@@ -23,7 +23,7 @@
 
 ---
 
-## 🛠️ Installation & Quick Start
+## Installation & Quick Start
 
 1. **Clone the repository:**
    ```bash
@@ -44,7 +44,7 @@
 
 ---
 
-## 🧰 Built With
+## Built With
 * [Python](https://www.python.org/) — Core systems logic
 * [Psutil](https://github.com/giampaolo/psutil) — Cross-platform process and system utilities
 * [Rich](https://github.com/Textualize/rich) — Terminal rendering and live layouts
