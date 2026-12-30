@@ -58,8 +58,6 @@ python cyberpulse.py
 
 *(Press **`Ctrl + C`** at any time to exit the dashboard cleanly.)*
 
----
-
 ## 🔄 How to Launch It Again Later
 Once you have installed CyberPulse once, you do **not** need to reinstall the requirements. Whenever you open a new terminal window, run:
 
@@ -75,10 +73,7 @@ cd cyberpulse
 .\.venv\Scripts\python.exe cyberpulse.py
 ```
 
----
-
-## 🩺 Troubleshooting Common Issues
-
+##  Troubleshooting Common Issues
 | Error Message | Why It Happens | Instant Fix |
 | :--- | :--- | :--- |
 | `zsh: command not found: python` or `pip` | macOS uses `python3` by default instead of `python`. | Run `python3 -m venv .venv` and then `source .venv/bin/activate` before running `pip` or `python`. |
@@ -86,14 +81,10 @@ cd cyberpulse
 | `ModuleNotFoundError: No module named 'psutil'` | The script was run using system Python instead of the virtual environment where dependencies were installed. | Run `./.venv/bin/python cyberpulse.py` (macOS/Linux) or activate `.venv` first. |
 | `xcrun: error: invalid active developer path` | macOS needs Xcode Command Line Tools to run `git` or `python3`. | Run `xcode-select --install` in your Mac Terminal. |
 
----
-
 ## Built With
 * [Python](https://www.python.org/) — Core systems logic
 * [Psutil](https://github.com/giampaolo/psutil) — Cross-platform process and system utilities
 * [Rich](https://github.com/Textualize/rich) — Terminal rendering and live layouts
-
----
 
 <div align="center">
   Developed by <a href="https://github.com/bhargavridam-alt">Ridam</a> ⚡
